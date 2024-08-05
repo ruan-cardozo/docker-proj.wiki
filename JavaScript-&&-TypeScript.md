@@ -1,0 +1,1 @@
+Learning about JavaScript and TypeScript
