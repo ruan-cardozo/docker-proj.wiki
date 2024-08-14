@@ -69,4 +69,13 @@ python manage.py startapp <app_name>
 my_project/__init__.py: Este ficheiro, aparentemente despretensioso, contém a magia que transforma um diretório num pacote Python. É essencial para organizar e importar módulos em seu projeto
 
 
+![image](https://github.com/user-attachments/assets/b7ba62bf-abf8-417b-bde3-df2ce6ab0b92)
+
+* project_name: O diretório raiz do seu projeto.
+* project_name/project_name: Este diretório interno contém as definições e a configuração principais do projeto.
+* app1, app2: Estas são as aplicações individuais que cria dentro do projeto.
+* static: Aloja ficheiros estáticos como CSS, JavaScript e imagens.
+* media: Armazena ficheiros carregados pelo utilizador.
+* templates: Contém modelos HTML.
+
 https://medium.com/django-unleashed/django-project-structure-a-comprehensive-guide-4b2ddbf2b6b8
