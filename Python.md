@@ -86,5 +86,14 @@ Modules: Use nomes em minúsculas com sublinhados para ficheiros de módulo. Exe
 Classes: Use CamelCase para nomes de classes. Exemplo: MyClass.
 Functions and variables: Use letras minúsculas com sublinhados para nomes de funções e variáveis. Exemplo: minha_função
 
+# Design de código modular
+
+Organize sua base de código em componentes modulares, fazendo com que cada componente se concentre em uma tarefa específica. Isso torna o código mais fácil de entender, testar e manter.
+
+* Apps: Divida seu projeto em vários aplicativos com base na funcionalidade. Cada aplicativo deve ser independente, lidando com um recurso específico.
+* Views: Mantenha suas visualizações concisas e focadas no tratamento de solicitações HTTP. Utilize vistas baseadas em classes para uma melhor organização.
+* Models: Organize os modelos de uma forma que reflicta a estrutura de dados do seu projeto. Utilize a herança de modelos e campos relacionados.
+* Templates: Utilize a herança de modelos para evitar a duplicação de código. Crie modelos reutilizáveis e mantenha-os organizados.
+* Utils: Para funções ou classes utilitárias que são utilizadas em todo o projeto, crie um módulo utils na sua aplicação.
 
 https://medium.com/django-unleashed/django-project-structure-a-comprehensive-guide-4b2ddbf2b6b8
