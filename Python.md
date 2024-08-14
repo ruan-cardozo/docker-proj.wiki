@@ -59,4 +59,7 @@ django-admin startproject <project_name>
 python manage.py startapp <app_name>
 ```
 
+![image](https://github.com/user-attachments/assets/7dc8fab9-89ff-43be-b02d-470c237d0287)
+
+
 https://medium.com/django-unleashed/django-project-structure-a-comprehensive-guide-4b2ddbf2b6b8
