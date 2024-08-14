@@ -61,5 +61,12 @@ python manage.py startapp <app_name>
 
 ![image](https://github.com/user-attachments/assets/7dc8fab9-89ff-43be-b02d-470c237d0287)
 
+* manage.py: Este pequeno mas poderoso script serve como porta de entrada para vários comandos de gerenciamento do Django. É a ferramenta através da qual você inicia o servidor de desenvolvimento, cria aplicações, executa migrações, e mais. manage.py é a batuta do maestro, guiando as atividades do seu projeto.
+* my_project/settings.py: Como o nome sugere, este arquivo abriga as configurações que configuram seu projeto Django. De configurações de banco de dados a listas de middleware, é aqui que você define como sua aplicação funciona. É semelhante ao blueprint que molda a estrutura do comportamento do seu projeto.
+* my_project/urls.py: O expedidor de URL - codificado em urls.py - mapeia URLs para visualizações. Este ficheiro determina que vista é apresentada quando um URL específico é acedido. É como um roteiro que orienta os utilizadores através das complexidades das páginas da sua aplicação.
+* my_project/wsgi.py: Abreviação de Web Server Gateway Interface, wsgi.py serve como ponto de entrada para sua aplicação quando implantada em um servidor de produção. É a ponte que liga a sua aplicação ao servidor Web, permitindo-lhe tratar os pedidos de entrada.
+* my_project/asgi.py: Semelhante ao wsgi.py, o asgi.py é o ponto de entrada para servidores Web assíncronos. Significa Asynchronous Server Gateway Interface e facilita o tratamento de pedidos HTTP assíncronos.
+my_project/__init__.py: Este ficheiro, aparentemente despretensioso, contém a magia que transforma um diretório num pacote Python. É essencial para organizar e importar módulos em seu projeto
+
 
 https://medium.com/django-unleashed/django-project-structure-a-comprehensive-guide-4b2ddbf2b6b8
