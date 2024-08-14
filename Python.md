@@ -51,5 +51,12 @@ This returns you to the global Python environment.
 # Django
 
 ## Como organizar um projeto com django ? 
+```bash
+django-admin startproject <project_name>
+```
+
+```bash
+python manage.py startapp <app_name>
+```
 
 https://medium.com/django-unleashed/django-project-structure-a-comprehensive-guide-4b2ddbf2b6b8
