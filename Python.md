@@ -36,4 +36,10 @@ To access a Python virtual environment, follow these steps:
    deactivate
    ```
 
+### 4. **To acess again after Deactivate the Virtual Environment: **
+   You need to navigate to the proj files and run:
+   ```bash
+   source <ENV_NAME>/bin/activate
+   ```
+
 This returns you to the global Python environment.
