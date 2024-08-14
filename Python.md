@@ -1,0 +1,39 @@
+## Como acessar o ambiente virtual do python ? 
+
+To access a Python virtual environment, follow these steps:
+
+### 1. **Create a Virtual Environment (if you haven't already):**
+   - Navigate to your project directory.
+   - Run the following command to create a virtual environment:
+     ```bash
+     python -m venv venv_name
+     ```
+   - Replace `venv_name` with the name you want to give your virtual environment.
+
+### 2. **Activate the Virtual Environment:**
+   The method to activate the virtual environment depends on your operating system.
+
+   - **On Windows:**
+     ```bash
+     venv_name\Scripts\activate
+     ```
+
+   - **On macOS/Linux:**
+     ```bash
+     source venv_name/bin/activate
+     ```
+
+   - **On PowerShell (Windows):**
+     ```bash
+     .\venv_name\Scripts\Activate.ps1
+     ```
+
+   Once activated, your terminal prompt should change to show the name of the virtual environment.
+
+### 3. **Deactivate the Virtual Environment:**
+   When you're done working, you can deactivate the virtual environment by simply running:
+   ```bash
+   deactivate
+   ```
+
+This returns you to the global Python environment.
