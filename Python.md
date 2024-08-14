@@ -1,3 +1,5 @@
+# Ambiente virtual python
+
 ## Como acessar o ambiente virtual do python ? 
 
 To access a Python virtual environment, follow these steps:
@@ -43,3 +45,11 @@ To access a Python virtual environment, follow these steps:
    ```
 
 This returns you to the global Python environment.
+
+***
+
+# Django
+
+## Como organizar um projeto com django ? 
+
+https://medium.com/django-unleashed/django-project-structure-a-comprehensive-guide-4b2ddbf2b6b8
