@@ -78,4 +78,13 @@ my_project/__init__.py: Este ficheiro, aparentemente despretensioso, contém a m
 * media: Armazena ficheiros carregados pelo utilizador.
 * templates: Contém modelos HTML.
 
+## Convenções de nomenclatura
+A consistência nas convenções de nomenclatura melhora a legibilidade do código. Siga estas convenções:
+
+Apps: Use nomes em minúsculas, com sublinhados em vez de espaços. Exemplo: my_app.
+Modules: Use nomes em minúsculas com sublinhados para ficheiros de módulo. Exemplo: meu_modulo.py.
+Classes: Use CamelCase para nomes de classes. Exemplo: MyClass.
+Functions and variables: Use letras minúsculas com sublinhados para nomes de funções e variáveis. Exemplo: minha_função
+
+
 https://medium.com/django-unleashed/django-project-structure-a-comprehensive-guide-4b2ddbf2b6b8
