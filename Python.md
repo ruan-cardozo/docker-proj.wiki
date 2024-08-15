@@ -81,10 +81,10 @@ my_project/__init__.py: Este ficheiro, aparentemente despretensioso, contém a m
 ## Convenções de nomenclatura
 A consistência nas convenções de nomenclatura melhora a legibilidade do código. Siga estas convenções:
 
-Apps: Use nomes em minúsculas, com sublinhados em vez de espaços. Exemplo: my_app.
-Modules: Use nomes em minúsculas com sublinhados para ficheiros de módulo. Exemplo: meu_modulo.py.
-Classes: Use CamelCase para nomes de classes. Exemplo: MyClass.
-Functions and variables: Use letras minúsculas com sublinhados para nomes de funções e variáveis. Exemplo: minha_função
+* Apps: Use nomes em minúsculas, com sublinhados em vez de espaços. Exemplo: my_app.
+* Modules: Use nomes em minúsculas com sublinhados para ficheiros de módulo. Exemplo: meu_modulo.py.
+* Classes: Use CamelCase para nomes de classes. Exemplo: MyClass.
+* Functions and variables: Use letras minúsculas com sublinhados para nomes de funções e variáveis. Exemplo: minha_função
 
 # Design de código modular
 
